@@ -7,6 +7,7 @@
     name: document.getElementById('name'),
     email: document.getElementById('email'),
     phone: document.getElementById('phone'),
+    event: document.getElementById('event'),
     link: document.getElementById('link'),
     website: form.querySelector('[name="website"]')
   };
@@ -21,12 +22,14 @@
     ev.preventDefault();
     var name = f.name.value.trim();
     var email = f.email.value.trim();
+    var eventName = f.event.value.trim();
     var link = f.link.value.trim();
     var phone = f.phone.value.trim();
 
     if (!name) return fail('Please enter your name.', f.name);
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) return fail('Please enter a valid email address.', f.email);
     if (phone && (!/^[0-9+().\-\s]+$/.test(phone) || phone.replace(/\D/g, '').length < 7)) return fail('Please check your phone number, or leave it blank.', f.phone);
+    if (!eventName) return fail('Please enter the name of your event.', f.event);
     if (link && !/^https?:\/\//i.test(link)) { link = 'https://' + link; f.link.value = link; }
     try { new URL(link); } catch (e) { return fail('Please paste the full link to your event.', f.link); }
 
@@ -39,7 +42,7 @@
     fetch(window.SUBMIT_URL, {
       method: 'POST',
       headers: { 'Content-Type': 'application/json', 'Accept': 'application/json' },
-      body: JSON.stringify({ name: name, email: email, phone: phone, link: link, website: f.website.value })
+      body: JSON.stringify({ name: name, email: email, phone: phone, event: eventName, link: link, website: f.website.value })
     })
       .then(function (r) { return r.json(); })
       .then(function (res) {
@@ -56,7 +59,7 @@
   function done() {
     btn.disabled = true;
     btn.textContent = 'Sent';
-    [f.name, f.email, f.phone, f.link].forEach(function (i) { i.readOnly = true; });
+    [f.name, f.email, f.phone, f.event, f.link].forEach(function (i) { i.readOnly = true; });
     var t = document.getElementById('thanks');
     t.hidden = false;
     t.scrollIntoView({ behavior: 'smooth', block: 'nearest' });

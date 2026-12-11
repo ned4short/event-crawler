@@ -61,6 +61,9 @@
       <label class="field"><span>Phone number <span class="optional">(optional)</span></span>
         <input type="tel" name="phone" id="phone" autocomplete="tel" maxlength="40">
       </label>
+      <label class="field">Event name
+        <input type="text" name="event" id="event" required maxlength="200">
+      </label>
       <label class="field">Event link
         <input type="url" name="link" id="link" placeholder="https://" required maxlength="1000">
       </label>
@@ -95,7 +98,7 @@
 // Submissions go to a PHP script on the ned4short.com hosting, which emails nedu@nedairfilters.com.
 window.SUBMIT_URL = 'https://www.ned4short.com/forms/event.php';
 </script>
-<script src="submit.js?v=11"></script>
+<script src="submit.js?v=12"></script>
 <script src="install.js?v=4"></script>
 </body>
 </html>

@@ -31,8 +31,8 @@ button, input { font: inherit; color: inherit; }
 
 /* Hero */
 .hero { padding-top: 32px; padding-bottom: 8px; }
-.hero h1 { margin: 0; font-size: clamp(38px, 6vw, 68px); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; }
-.hl { white-space: nowrap; background: var(--yellow); color: var(--ink); padding: 0 8px; border-radius: 4px; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
+.hero h1 { margin: 0; padding-bottom: 0.18em; font-size: clamp(38px, 6vw, 68px); line-height: 1.02; font-weight: 800; letter-spacing: -0.03em; }
+.hl { white-space: nowrap; text-decoration: underline; text-decoration-color: var(--yellow); text-decoration-thickness: 0.2em; text-underline-offset: 0.08em; text-decoration-skip-ink: none; }
 .hero p { margin: 16px 0 0; font-size: 19px; line-height: 1.5; color: var(--muted); max-width: 620px; }
 
 /* Search panel */

@@ -154,6 +154,8 @@
     // then after every 15 more (30, 45, 60...), but never within the last 10 events.
     var AD_FIRST = 15, AD_EVERY = 15, AD_MIN_LIST = 25, AD_END_GAP = 10;
     var shown = 0, adNo = 0, total = list.length;
+    // One "Get your event in our stories" card, after the 8th event (or at the end of shorter lists).
+    var STORY_AT = Math.min(8, total);
     groups.forEach(function (g) {
       var sec = el('section', 'group');
       var h = el('h3');
@@ -163,6 +165,7 @@
       g.items.forEach(function (e) {
         sec.appendChild(card(e));
         shown++;
+        if (shown === STORY_AT) sec.appendChild(storyCard());
         if (total > AD_MIN_LIST && shown >= AD_FIRST && (shown - AD_FIRST) % AD_EVERY === 0 && total - shown >= AD_END_GAP) {
           adNo++;
           var ad = el('div', 'inline-ads');
@@ -173,6 +176,18 @@
       });
       box.appendChild(sec);
     });
+  }
+
+  function storyCard() {
+    var d = el('aside', 'story-card');
+    d.innerHTML = '<p class="story-kicker">Hosting something?</p>' +
+      '<h3>Get your event in our stories<span class="red">.</span></h3>' +
+      '<p>Tag <strong>@theboredbandit27</strong> or use <strong>#TheBoredBandit</strong> in your post or story, and we\u2019ll share it.</p>' +
+      '<div class="social-btns">' +
+      '<a class="social-btn ig" href="https://www.instagram.com/theboredbandit27/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg> Follow on Instagram</a>' +
+      '<a class="social-btn fb" href="https://www.facebook.com/theboredbandit" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg> Follow on Facebook</a>' +
+      '</div>';
+    return d;
   }
 
   // ---------- starred events (saved on this device) ----------

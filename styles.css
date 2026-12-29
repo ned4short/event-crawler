@@ -271,3 +271,23 @@ a.chip.when[aria-pressed="true"] { color: #fff; }
 .help-box p { margin: 0 0 18px; color: var(--muted); font-size: 17px; line-height: 1.5; }
 .help-box .secondary { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
 @media (max-width: 640px) { .help-box .secondary { width: 100%; } }
+
+/* Instagram / Facebook */
+.social-links { display: flex; align-items: center; justify-content: center; gap: 10px; font-weight: 600; }
+.social-links a { display: inline-flex; width: 36px; height: 36px; align-items: center; justify-content: center; border: 2px solid var(--ink); border-radius: 50%; color: var(--ink); }
+.social-links a:hover { background: var(--yellow); }
+.social-btns { display: flex; flex-wrap: wrap; gap: 10px; }
+.social-btn { display: inline-flex; align-items: center; gap: 8px; height: 46px; padding: 0 18px; border-radius: 12px; color: #fff; font-weight: 700; text-decoration: none; }
+.social-btn.ig { background: #C13584; }
+.social-btn.fb { background: #1877F2; }
+.social-btn:hover { filter: brightness(0.92); }
+.story-card { margin: 14px 0; border: 2px solid var(--ink); border-radius: 18px; padding: 20px; background: #FFF8E1; box-shadow: 6px 6px 0 var(--red); }
+.story-card h3 { display: block; margin: 0 0 6px; padding: 0; border: 0; position: static; background: none; color: var(--ink); text-transform: none; font-size: 22px; font-weight: 800; letter-spacing: -0.02em; }
+.story-card p { margin: 0 0 14px; color: var(--muted); line-height: 1.5; }
+.story-card .story-kicker { margin: 0 0 4px; color: var(--red); font-weight: 700; text-transform: uppercase; font-size: 13px; letter-spacing: 0.06em; }
+.social-box { margin-top: 28px; margin-bottom: 8px; max-width: 620px; border: 2px solid var(--ink); border-radius: 20px; padding: 24px; box-shadow: 8px 8px 0 var(--red); background: #fff; }
+.social-box h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
+.social-box p { margin: 0 0 18px; color: var(--muted); font-size: 17px; line-height: 1.5; }
+.follow-nudge { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 14px; }
+.follow-nudge a { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+@media (max-width: 640px) { .social-btn { flex: 1 1 100%; justify-content: center; } }

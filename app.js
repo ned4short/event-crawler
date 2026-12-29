@@ -182,7 +182,7 @@
     var d = el('aside', 'story-card');
     d.innerHTML = '<p class="story-kicker">Hosting something?</p>' +
       '<h3>Get your event in our stories<span class="red">.</span></h3>' +
-      '<p>Tag <strong>@theboredbandit27</strong> or use <strong>#TheBoredBandit</strong> in your post or story, and we\u2019ll share it.</p>' +
+      '<p>Tag <strong>@theboredbandit27</strong> on Instagram or <strong>The Bored Bandit</strong> on Facebook in your post and/or story, and we\u2019ll share your event.</p>' +
       '<div class="social-btns">' +
       '<a class="social-btn ig" href="https://www.instagram.com/theboredbandit27/" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1.2" fill="currentColor" stroke="none"/></svg> Follow on Instagram</a>' +
       '<a class="social-btn fb" href="https://www.facebook.com/theboredbandit" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M13.5 21v-7.5h2.6l.4-3h-3V8.6c0-.9.3-1.5 1.6-1.5h1.6V4.4c-.3 0-1.2-.1-2.3-.1-2.3 0-3.9 1.4-3.9 4v2.2H8v3h2.5V21h3z"/></svg> Follow on Facebook</a>' +

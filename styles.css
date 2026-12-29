@@ -264,3 +264,10 @@ a.chip.when[aria-pressed="true"] { color: #fff; }
 .area-hint { margin: 10px 0 0 !important; font-size: 16px !important; }
 .area-hint a { font-weight: 700; }
 @media (max-width: 520px) { .area-menu { right: auto; left: 0; } }
+
+/* Submit page: "Need help with your event?" box */
+.help-box { margin-top: 28px; margin-bottom: 8px; max-width: 620px; border: 2px solid var(--ink); border-radius: 20px; padding: 24px; box-shadow: 8px 8px 0 var(--blue); background: #fff; }
+.help-box h2 { margin: 0 0 8px; font-size: 24px; letter-spacing: -0.02em; }
+.help-box p { margin: 0 0 18px; color: var(--muted); font-size: 17px; line-height: 1.5; }
+.help-box .secondary { display: inline-flex; align-items: center; justify-content: center; text-decoration: none; }
+@media (max-width: 640px) { .help-box .secondary { width: 100%; } }

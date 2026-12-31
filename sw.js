@@ -1,7 +1,7 @@
 /* Bored Bandit service worker: makes the site installable and keeps it usable on a weak connection. */
-var VERSION = 'ec-v24';
+var VERSION = 'ec-v25';
 var SHELL = [
-  './', 'index.html', 'submit.html', 'contact.html', 'styles.css?v=30', 'app.js?v=30', 'submit.js?v=12', 'contact.js?v=1', 'install.js?v=4',
+  './', 'index.html', 'submit.html', 'contact.html', 'styles.css?v=30', 'app.js?v=31', 'submit.js?v=12', 'contact.js?v=1', 'install.js?v=4',
   'data/tx-zips.json', 'data/tx-cities.json?v=3', 'favicon.png', 'icons/icon-192.png?v=2', 'logo.webp?v=2', 'manifest.webmanifest'
 ];
 var SHEET_KEY = 'https://boredbandit.nedwebservices.com/__last-sheet.csv';

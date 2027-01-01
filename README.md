@@ -25,7 +25,7 @@ Columns (first row): Date, Time, Event Name, Venue Name, Address, City, State, Z
 - Custom domain `boredbandit.nedwebservices.com` (set in `CNAME`).
 - DNS: a `CNAME` record for `eventcrawler` on nedwebservices.com pointing to `ned4short.github.io`.
 
-© 2026 Ned Web Services. All rights reserved.
+© 2027 Ned Web Services. All rights reserved.
 
 ## Event submissions
 
